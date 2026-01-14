@@ -8,7 +8,7 @@
     <Window.Resources>
         <Style x:Key="DetailsButtonStyle" TargetType="{x:Type Button}">
             <Setter Property="Foreground" Value="#0066CC"/>
-            <Setter Property="FontFamily" Value="Segoe UI"/>
+            <Setter Property="FontFamily" Value="Arial"/>
             <Setter Property="Margin" Value="20 0"/>
             <Setter Property="Template">
                 <Setter.Value>
@@ -34,7 +34,7 @@
         <StackPanel>
             <TextBlock x:Name="TitleTextBlock"
                        Background="#C75050"
-                       FontFamily="Segoe UI Light, Segoe UI"
+                       FontFamily="Arial"
                        FontSize="20"
                        Foreground="#F5F5F5"
                        Padding="20 20 80 20"/>

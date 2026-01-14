@@ -128,7 +128,7 @@
             </Style.Triggers>
         </Style>
         <Style TargetType="{x:Type Button}">
-            <Setter Property="FontFamily" Value="Segoe UI"/>
+            <Setter Property="FontFamily" Value="Arial"/>
             <Setter Property="Margin" Value="7 0"/>
             <Setter Property="Template">
                 <Setter.Value>
@@ -149,7 +149,7 @@
             </Setter>
         </Style>
         <Style x:Key="TimeExpiredLabelStyle" TargetType="{x:Type Label}">
-            <Setter Property="FontFamily" Value="Segoe UI"/>
+            <Setter Property="FontFamily" Value="Arial"/>
             <Setter Property="Margin" Value="7 0"/>
             <Setter Property="Template">
                 <Setter.Value>
@@ -214,9 +214,10 @@
                 <local:SizeToFitTextBox x:Name="TitleTextBox"
                                         Background="{x:Null}"
                                         BorderBrush="{x:Null}"
-                                        FontFamily="Segoe UI"
+                                        FontFamily="Arial"
+                                        FontWeight="Bold"
                                         KeyDown="TitleTextBoxKeyDown"
-                                        MaxFontSize="12"
+                                        MaxFontSize="14"
                                         MinFontSize="8"
                                         PreviewMouseDown="TitleTextBoxPreviewMouseDown"
                                         PreviewGotKeyboardFocus="TitleTextBoxPreviewGotKeyboardFocus"
@@ -226,7 +227,7 @@
                 <local:SizeToFitTextBox x:Name="TimerTextBox"
                                         Background="{x:Null}"
                                         BorderBrush="{x:Null}"
-                                        FontFamily="Segoe UI Light, Segoe UI"
+                                        FontFamily="Arial"
                                         Margin="0 1 0 4"
                                         MaxFontSize="18"
                                         MinFontSize="8"

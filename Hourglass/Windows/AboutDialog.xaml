@@ -17,7 +17,7 @@
         <DockPanel LastChildFill="True">
             <TextBlock Background="Gray"
                        DockPanel.Dock="Top"
-                       FontFamily="Segoe UI Light, Segoe UI"
+                       FontFamily="Arial"
                        FontSize="20"
                        Foreground="#F5F5F5"
                        Padding="20 20 80 20"
